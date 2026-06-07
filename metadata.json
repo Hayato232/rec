@@ -1,0 +1,6 @@
+{
+  "name": "Portfolio Học Tập Vũ Quốc Huy",
+  "description": "Portfolio học tập môn Nhập môn Công nghệ số và Ứng dụng AI - Sinh viên Vũ Quốc Huy",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
